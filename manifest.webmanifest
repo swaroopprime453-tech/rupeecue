@@ -1,0 +1,1 @@
+{"name":"RupeeCue","short_name":"RupeeCue","description":"Daily expense tracker with a safe-to-spend amount","id":"./","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#fbf4e6","theme_color":"#fbf4e6","icons":[{"src":"icon-180.png","sizes":"180x180","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
